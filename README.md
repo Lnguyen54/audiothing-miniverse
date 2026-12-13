@@ -69,3 +69,4 @@ Check that the instrument track is armed and receiving MIDI, that the master out
 Audiothing Miniverse is a plugin by AudioThing. Minimoog is a trademark of its respective owner; AudioThing and its marks belong to AudioThing.
 
 <!-- m:97ffd8681a -->
+
